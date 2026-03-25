@@ -3,7 +3,7 @@
 require_relative "lib/active_record_deadlock_handler/version"
 
 Gem::Specification.new do |spec|
-  spec.name          = "active_record_deadlock_handler"
+  spec.name          = "active-record-deadlock-handler"
   spec.version       = ActiveRecordDeadlockHandler::VERSION
   spec.authors       = ["afshmini"]
   spec.email         = ["afshmini@gmail.com"]
@@ -14,7 +14,7 @@ Gem::Specification.new do |spec|
     (including PG::TRDeadlockDetected) with configurable exponential backoff and jitter.
     Provides hooks for custom callbacks, structured logging, and Rails initializer support.
   DESC
-  spec.homepage      = "https://github.com/afshmini/deadlock-handler"
+  spec.homepage      = "https://github.com/afshmini/active-record-deadlock-handler"
   spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 2.7.0"
